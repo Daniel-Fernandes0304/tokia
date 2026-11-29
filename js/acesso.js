@@ -1,5 +1,7 @@
 // Validacao simples do login e do cadastro.
-// E um prototipo: nenhum dado e enviado nem salvo.
+// E um prototipo: nenhum dado e enviado para um servidor.
+// O usuario criado fica guardado so nesta aba (sessionStorage),
+// e some quando a aba e fechada. A senha nao e guardada.
 
 let formLogin = document.getElementById("form-login");
 let formCadastro = document.getElementById("form-cadastro");
@@ -9,6 +11,16 @@ let mensagem = document.getElementById("mensagem");
 function mostrarErro(texto) {
   mensagem.textContent = texto;
   mensagem.hidden = false;
+}
+
+// Entra no painel. Sem usuario novo, aparece a Marina do prototipo
+function entrar(usuario) {
+  sessionStorage.clear();
+
+  if (usuario !== null) {
+    sessionStorage.setItem("usuario", JSON.stringify(usuario));
+  }
+  window.location.href = "visao-geral.html";
 }
 
 // Tela de login
@@ -24,7 +36,7 @@ if (formLogin) {
     } else if (!email.includes("@")) {
       mostrarErro("Digite um e-mail válido.");
     } else {
-      window.location.href = "visao-geral.html";
+      entrar(null);
     }
   });
 
@@ -59,7 +71,8 @@ if (formCadastro) {
     } else if (!termos) {
       mostrarErro("Aceite os termos de uso para continuar.");
     } else {
-      window.location.href = "visao-geral.html";
+      let usuario = { nome: nome, squad: squad, papel: papel };
+      entrar(usuario);
     }
   });
 }

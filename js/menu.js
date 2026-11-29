@@ -33,3 +33,36 @@ atualizarContador();
 // No celular, rola o menu ate o item da tela atual
 let menu = document.querySelector(".menu nav");
 menu.scrollLeft = document.querySelector(".ativo").offsetLeft - 16;
+
+// Mostra os dados de quem criou a conta
+let textoUsuario = sessionStorage.getItem("usuario");
+
+if (textoUsuario !== null) {
+  let usuario = JSON.parse(textoUsuario);
+
+  // iniciais: primeira letra do primeiro e do ultimo nome
+  let nomes = usuario.nome.split(" ");
+  let iniciais = nomes[0][0];
+  if (nomes.length > 1) {
+    iniciais += nomes[nomes.length - 1][0];
+  }
+
+  document.getElementById("nome-usuario").textContent = usuario.nome;
+  document.getElementById("papel-usuario").textContent = usuario.papel;
+  document.getElementById("iniciais").textContent = iniciais.toUpperCase();
+
+  for (let item of document.querySelectorAll(".nome-squad")) {
+    item.textContent = usuario.squad;
+  }
+
+  // so existe na tela de alertas: "Squad Beta" vira "#squad-beta"
+  let canal = document.getElementById("canal-slack");
+  if (canal) {
+    canal.textContent = "#" + usuario.squad.toLowerCase().replace(" ", "-");
+  }
+}
+
+// Ao sair, apaga os dados temporarios
+document.getElementById("sair").addEventListener("click", function () {
+  sessionStorage.clear();
+});

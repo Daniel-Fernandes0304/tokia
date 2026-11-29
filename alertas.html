@@ -23,12 +23,12 @@
         <a href="relatorios.html"><img src="img/relatorios.svg" alt="">Relatórios</a>
       </nav>
       <div class="usuario">
-        <div class="squad"><small>SQUAD</small>Squad Alfa</div>
+        <div class="squad"><small>SQUAD</small><span class="nome-squad">Squad Alfa</span></div>
         <div class="pessoa">
-          <div class="iniciais">MS</div>
-          <div>Marina Souza<small>Tech lead</small></div>
+          <div class="iniciais" id="iniciais">MS</div>
+          <div><span id="nome-usuario">Marina Souza</span><small id="papel-usuario">Tech lead</small></div>
         </div>
-        <a href="index.html" class="sair"><img src="img/sair.svg" alt="">Sair</a>
+        <a href="index.html" class="sair" id="sair"><img src="img/sair.svg" alt="">Sair</a>
       </div>
     </aside>
 
@@ -36,7 +36,7 @@
     <main class="conteudo">
       <div class="topo">
         <div>
-          <div class="sobretitulo">Squad Alfa · mês atual</div>
+          <div class="sobretitulo"><span class="nome-squad">Squad Alfa</span> · mês atual</div>
           <h1>Alertas</h1>
           <p>Avisos de consumo acima do esperado, para agir antes de o gasto aparecer na fatura.</p>
         </div>
@@ -112,7 +112,7 @@
           <fieldset>
             <legend>Canais</legend>
             <label class="opcao"><input type="checkbox" checked> E-mail da squad</label>
-            <label class="opcao"><input type="checkbox" checked> Slack · #squad-alfa</label>
+            <label class="opcao"><input type="checkbox" checked> Slack · <span id="canal-slack">#squad-alfa</span></label>
             <label class="opcao"><input type="checkbox"> Webhook</label>
           </fieldset>
           <button type="submit" class="botao largo espaco">Salvar regras</button>

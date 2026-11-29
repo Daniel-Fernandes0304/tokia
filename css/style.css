@@ -450,6 +450,12 @@ legend {
   font-weight: 400;
 }
 
+/* nome comprido quebra a linha */
+.pessoa > div:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .iniciais {
   flex: none;
   width: 38px;
