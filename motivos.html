@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO K IA - Motivos de uso</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="painel">
+
+    <!-- Menu lateral -->
+    <aside class="menu">
+      <a href="visao-geral.html" class="logo" aria-label="TO K IA">TO<img src="img/logo.svg" alt=""><span>IA</span></a>
+      <nav aria-label="Principal">
+        <a href="visao-geral.html"><img src="img/visao-geral.svg" alt="">Visão geral</a>
+        <a href="consumo.html"><img src="img/consumo.svg" alt="">Consumo</a>
+        <a href="motivos.html" class="ativo" aria-current="page"><img src="img/motivos-ativo.svg" alt="">Motivos de uso</a>
+        <a href="quotas.html"><img src="img/quotas.svg" alt="">Quotas</a>
+        <a href="alertas.html"><img src="img/alertas.svg" alt="">Alertas<span class="contador qtd-alertas">3</span></a>
+        <a href="relatorios.html"><img src="img/relatorios.svg" alt="">Relatórios</a>
+      </nav>
+      <div class="usuario">
+        <div class="squad"><small>SQUAD</small>Squad Alfa</div>
+        <div class="pessoa">
+          <div class="iniciais">MS</div>
+          <div>Marina Souza<small>Tech lead</small></div>
+        </div>
+        <a href="index.html" class="sair"><img src="img/sair.svg" alt="">Sair</a>
+      </div>
+    </aside>
+
+    <!-- Conteúdo -->
+    <main class="conteudo">
+      <div class="topo">
+        <div>
+          <div class="sobretitulo">Squad Alfa · mês atual</div>
+          <h1>Motivos de uso</h1>
+          <p>Cada chamada recebe uma categoria que explica por que a IA foi acionada.</p>
+        </div>
+      </div>
+
+      <div class="colunas maior">
+        <section class="cartao">
+          <h2>Custo por motivo</h2>
+          <p class="pequeno">14.150 chamadas interceptadas no mês</p>
+          <div class="rolagem">
+            <table class="tabela-media">
+              <thead>
+                <tr><th>Motivo</th><th class="num">Chamadas</th><th class="num">Tokens</th><th class="num">Custo</th><th class="num">Por chamada</th><th>Participação</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="tag verde">Atendimento ao cliente</span></td>
+                  <td class="num">8.600</td>
+                  <td class="num">3,6 M</td>
+                  <td class="num">R$ 1.090</td>
+                  <td class="num">R$ 0,13</td>
+                  <td>
+                    <div class="participacao">
+                      <div class="barra fina"><div style="width: 43%"></div></div>
+                      <span class="porcento">43%</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="tag">Resumo de documentos</span></td>
+                  <td class="num">1.400</td>
+                  <td class="num">1,7 M</td>
+                  <td class="num">R$ 540</td>
+                  <td class="num">R$ 0,39</td>
+                  <td>
+                    <div class="participacao">
+                      <div class="barra fina"><div style="width: 22%"></div></div>
+                      <span class="porcento">22%</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="tag laranja">Geração de conteúdo</span></td>
+                  <td class="num">650</td>
+                  <td class="num">1,3 M</td>
+                  <td class="num">R$ 410</td>
+                  <td class="num">R$ 0,63</td>
+                  <td>
+                    <div class="participacao">
+                      <div class="barra fina"><div style="width: 16%"></div></div>
+                      <span class="porcento">16%</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="tag amarela">Extração de dados</span></td>
+                  <td class="num">2.300</td>
+                  <td class="num">1,0 M</td>
+                  <td class="num">R$ 320</td>
+                  <td class="num">R$ 0,14</td>
+                  <td>
+                    <div class="participacao">
+                      <div class="barra fina"><div style="width: 13%"></div></div>
+                      <span class="porcento">13%</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="destaque">
+                  <td><span class="tag fora"><img src="img/proibido.svg" alt="">Fora do escopo</span><small>Tokens gastos à toa</small></td>
+                  <td class="num">1.200</td>
+                  <td class="num">0,5 M</td>
+                  <td class="num marrom">R$ 150</td>
+                  <td class="num">R$ 0,13</td>
+                  <td>
+                    <div class="participacao">
+                      <div class="barra fina"><div class="marrom" style="width: 6%"></div></div>
+                      <span class="porcento">6%</span>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr><td>Total da squad</td><td class="num">14.150</td><td class="num">8,1 M</td><td class="num">R$ 2.510</td><td class="num">R$ 0,18</td><td>100%</td></tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+        <section class="cartao">
+          <h2>Como a chamada é classificada</h2>
+          <p class="espaco"><strong>Etiqueta da aplicação</strong></p>
+          <p class="fraco">O sistema informa o motivo ao chamar a IA. É a forma mais precisa.</p>
+          <p class="espaco"><strong>Classificação automática</strong></p>
+          <p class="fraco">Quando não há etiqueta, o módulo infere o motivo a partir da chamada.</p>
+          <div class="definicao">
+            <p class="marrom"><strong>Fora do escopo</strong></p>
+            <p>Quando o pedido não tem relação com a finalidade da solução, a chamada conta como token gasto à toa.</p>
+          </div>
+          <div class="divisao">
+            <div style="width: 68%; background: #1e6f55"></div>
+            <div style="width: 32%; background: #101a17"></div>
+          </div>
+          <div class="entre pequeno"><span>68% por etiqueta</span><span>32% automática</span></div>
+        </section>
+      </div>
+
+      <!-- Desperdício -->
+      <section class="cartao desperdicio">
+        <h2>Tokens gastos à toa</h2>
+        <p class="fraco">Pedidos aleatórios que não são dúvidas nem ajuda dentro da finalidade da solução, como pedir um poema, uma piada ou um código pessoal ao assistente de atendimento. Não geram valor e entram como desperdício.</p>
+        <div class="numeros">
+          <div><span class="pequeno">Chamadas</span><div class="numero medio">1.200</div></div>
+          <div><span class="pequeno">Desperdício</span><div class="numero medio marrom">R$ 150</div></div>
+          <div><span class="pequeno">Do custo</span><div class="numero medio">6%</div></div>
+        </div>
+        <div class="colunas">
+          <div>
+            <div class="sobretitulo">Pedidos mais comuns fora do escopo</div>
+            <table>
+              <tbody>
+                <tr><td>Textos pessoais (poemas, mensagens, piadas)</td><td class="num">520</td><td class="num">R$ 62</td></tr>
+                <tr><td>Código ou tarefas sem relação com o cliente</td><td class="num">310</td><td class="num">R$ 48</td></tr>
+                <tr><td>Conversa sem pergunta (testes, “oi”, curiosidades)</td><td class="num">370</td><td class="num">R$ 40</td></tr>
+              </tbody>
+            </table>
+            <p class="pequeno">94% vêm do Assistente de atendimento.</p>
+          </div>
+          <fieldset class="caixa" style="margin: 0">
+            <legend>O que fazer com essas chamadas</legend>
+            <label class="opcao"><input type="radio" name="escopo" value="registrar"> Só registrar como desperdício</label>
+            <label class="opcao"><input type="radio" name="escopo" value="avisar" checked> Avisar o usuário que o pedido está fora do escopo</label>
+            <label class="opcao"><input type="radio" name="escopo" value="bloquear"> Bloquear antes de gastar tokens</label>
+            <p id="explicacao" class="pequeno" role="status">O usuário recebe um aviso de que o pedido não faz parte da finalidade da solução. A chamada ainda é registrada.</p>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="cartao">
+        <div class="entre">
+          <div>
+            <h2>Chamadas recentes</h2>
+            <p class="pequeno">Últimas chamadas interceptadas, com o motivo atribuído</p>
+          </div>
+          <label class="opcao"><input type="checkbox" id="so-fora"> Mostrar só fora do escopo</label>
+        </div>
+        <div class="rolagem">
+          <table id="tabela-chamadas" class="tabela-larga">
+            <thead>
+              <tr><th>Hora</th><th>Solução</th><th>Cliente ou projeto</th><th>Motivo</th><th class="num">Tokens</th><th class="num">Custo</th><th>Origem</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="num">09:12</td>
+                <td><strong>Assistente de atendimento</strong></td>
+                <td>Cliente Aurora</td>
+                <td><span class="tag verde">Atendimento ao cliente</span></td>
+                <td class="num">410</td>
+                <td class="num">R$ 0,12</td>
+                <td><span class="tag vazia">Etiqueta</span></td>
+              </tr>
+              <tr>
+                <td class="num">09:11</td>
+                <td><strong>Análise de contratos</strong></td>
+                <td>Cliente Vértice</td>
+                <td><span class="tag">Resumo de documentos</span></td>
+                <td class="num">1.280</td>
+                <td class="num">R$ 0,41</td>
+                <td><span class="tag preta">Automática</span></td>
+              </tr>
+              <tr class="fora-escopo">
+                <td class="num">09:09</td>
+                <td><strong>Assistente de atendimento</strong></td>
+                <td>Cliente Vértice<small>Pedido: “escreva um poema de aniversário”</small></td>
+                <td><span class="tag fora"><img src="img/proibido.svg" alt="">Fora do escopo</span></td>
+                <td class="num">520</td>
+                <td class="num marrom">R$ 0,16</td>
+                <td><span class="tag preta">Automática</span></td>
+              </tr>
+              <tr>
+                <td class="num">09:07</td>
+                <td><strong>Gerador de propostas</strong></td>
+                <td>Projeto interno · Comercial</td>
+                <td><span class="tag laranja">Geração de conteúdo</span></td>
+                <td class="num">2.150</td>
+                <td class="num">R$ 0,66</td>
+                <td><span class="tag vazia">Etiqueta</span></td>
+              </tr>
+              <tr class="fora-escopo">
+                <td class="num">09:05</td>
+                <td><strong>Assistente de atendimento</strong></td>
+                <td>Cliente Aurora<small>Pedido: “me conta uma piada”</small></td>
+                <td><span class="tag fora"><img src="img/proibido.svg" alt="">Fora do escopo</span></td>
+                <td class="num">180</td>
+                <td class="num marrom">R$ 0,05</td>
+                <td><span class="tag preta">Automática</span></td>
+              </tr>
+              <tr>
+                <td class="num">09:04</td>
+                <td><strong>Análise de contratos</strong></td>
+                <td>Projeto interno · Jurídico</td>
+                <td><span class="tag amarela">Extração de dados</span></td>
+                <td class="num">450</td>
+                <td class="num">R$ 0,14</td>
+                <td><span class="tag preta">Automática</span></td>
+              </tr>
+              <tr>
+                <td class="num">09:02</td>
+                <td><strong>Assistente de atendimento</strong></td>
+                <td>Cliente Aurora</td>
+                <td><span class="tag verde">Atendimento ao cliente</span></td>
+                <td class="num">430</td>
+                <td class="num">R$ 0,13</td>
+                <td><span class="tag vazia">Etiqueta</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/motivos.js"></script>
+</body>
+</html>

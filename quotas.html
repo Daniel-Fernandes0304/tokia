@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO K IA - Quotas de gasto</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="painel">
+
+    <!-- Menu lateral -->
+    <aside class="menu">
+      <a href="visao-geral.html" class="logo" aria-label="TO K IA">TO<img src="img/logo.svg" alt=""><span>IA</span></a>
+      <nav aria-label="Principal">
+        <a href="visao-geral.html"><img src="img/visao-geral.svg" alt="">Visão geral</a>
+        <a href="consumo.html"><img src="img/consumo.svg" alt="">Consumo</a>
+        <a href="motivos.html"><img src="img/motivos.svg" alt="">Motivos de uso</a>
+        <a href="quotas.html" class="ativo" aria-current="page"><img src="img/quotas-ativo.svg" alt="">Quotas</a>
+        <a href="alertas.html"><img src="img/alertas.svg" alt="">Alertas<span class="contador qtd-alertas">3</span></a>
+        <a href="relatorios.html"><img src="img/relatorios.svg" alt="">Relatórios</a>
+      </nav>
+      <div class="usuario">
+        <div class="squad"><small>SQUAD</small>Squad Alfa</div>
+        <div class="pessoa">
+          <div class="iniciais">MS</div>
+          <div>Marina Souza<small>Tech lead</small></div>
+        </div>
+        <a href="index.html" class="sair"><img src="img/sair.svg" alt="">Sair</a>
+      </div>
+    </aside>
+
+    <!-- Conteúdo -->
+    <main class="conteudo">
+      <div class="topo">
+        <div>
+          <div class="sobretitulo">Squad Alfa · mês atual</div>
+          <h1>Quotas de gasto</h1>
+          <p>Limites mensais por solução. Ao chegar no limite, a squad decide se bloqueia ou só avisa.</p>
+        </div>
+      </div>
+
+      <!-- Totais -->
+      <div class="cartoes tres">
+        <div class="cartao">
+          <p class="pequeno">Limite total</p>
+          <div class="numero" id="total-limite">R$ 4.400</div>
+        </div>
+        <div class="cartao">
+          <p class="pequeno">Gasto</p>
+          <div class="numero" id="total-gasto">R$ 2.510</div>
+        </div>
+        <div class="cartao escuro">
+          <p class="pequeno">Disponível</p>
+          <div class="numero" id="total-livre">R$ 1.890</div>
+        </div>
+      </div>
+
+      <div class="colunas">
+        <!-- Um cartão por solução. Os valores ficam nos atributos data- -->
+        <div class="lista">
+          <section class="cartao quota" data-solucao="Assistente de atendimento" data-gasto="1240" data-limite="1500">
+            <div class="entre">
+              <h3>Assistente de atendimento</h3>
+              <span class="tag laranja">Acima de 80%</span>
+            </div>
+            <div class="barra grossa"><div class="laranja" style="width: 83%"></div><span style="left: 80%"></span></div>
+            <div class="entre fraco"><span class="porcento gasto">R$ 1.240 de R$ 1.500</span><span class="porcento usado">83%</span></div>
+            <p class="pequeno regra espaco">Aviso em 80% · Ao chegar em 100%: Só avisar</p>
+          </section>
+          <section class="cartao quota" data-solucao="Análise de contratos" data-gasto="860" data-limite="1600">
+            <div class="entre">
+              <h3>Análise de contratos</h3>
+              <span class="tag verde">Dentro do limite</span>
+            </div>
+            <div class="barra grossa"><div style="width: 54%"></div><span style="left: 80%"></span></div>
+            <div class="entre fraco"><span class="porcento gasto">R$ 860 de R$ 1.600</span><span class="porcento usado">54%</span></div>
+            <p class="pequeno regra espaco">Aviso em 80% · Ao chegar em 100%: Bloquear em 100%</p>
+          </section>
+          <section class="cartao quota" data-solucao="Gerador de propostas" data-gasto="410" data-limite="1300">
+            <div class="entre">
+              <h3>Gerador de propostas</h3>
+              <span class="tag verde">Dentro do limite</span>
+            </div>
+            <div class="barra grossa"><div style="width: 32%"></div><span style="left: 80%"></span></div>
+            <div class="entre fraco"><span class="porcento gasto">R$ 410 de R$ 1.300</span><span class="porcento usado">32%</span></div>
+            <p class="pequeno regra espaco">Aviso em 80% · Ao chegar em 100%: Só avisar</p>
+          </section>
+        </div>
+
+        <form id="form-quota" class="cartao lista">
+          <h2>Nova quota</h2>
+          <div class="campo">
+            <label for="q-solucao">Solução</label>
+            <select id="q-solucao" required>
+              <option value="">Selecione</option>
+              <option>Assistente de atendimento</option>
+              <option>Análise de contratos</option>
+              <option>Gerador de propostas</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="q-limite">Limite mensal (R$)</label>
+            <input id="q-limite" type="number" min="1" placeholder="1000" required>
+          </div>
+          <div class="campo">
+            <label for="q-aviso">Avisar ao atingir (%)</label>
+            <input id="q-aviso" type="number" min="1" max="100" value="80" required>
+          </div>
+          <fieldset class="caixa" style="margin: 0">
+            <legend>Ao chegar em 100%</legend>
+            <label class="opcao"><input type="radio" name="acao" value="Só avisar" checked> Só avisar</label>
+            <label class="opcao"><input type="radio" name="acao" value="Bloquear em 100%"> Bloquear novas chamadas</label>
+          </fieldset>
+          <button type="submit" class="botao largo">Salvar quota</button>
+          <p id="mensagem" class="sucesso centro" role="status"></p>
+        </form>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/quotas.js"></script>
+</body>
+</html>

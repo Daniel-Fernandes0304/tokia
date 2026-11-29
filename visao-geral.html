@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO K IA - Visão geral</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="painel">
+
+    <!-- Menu lateral -->
+    <aside class="menu">
+      <a href="visao-geral.html" class="logo" aria-label="TO K IA">TO<img src="img/logo.svg" alt=""><span>IA</span></a>
+      <nav aria-label="Principal">
+        <a href="visao-geral.html" class="ativo" aria-current="page"><img src="img/visao-geral-ativo.svg" alt="">Visão geral</a>
+        <a href="consumo.html"><img src="img/consumo.svg" alt="">Consumo</a>
+        <a href="motivos.html"><img src="img/motivos.svg" alt="">Motivos de uso</a>
+        <a href="quotas.html"><img src="img/quotas.svg" alt="">Quotas</a>
+        <a href="alertas.html"><img src="img/alertas.svg" alt="">Alertas<span class="contador qtd-alertas">3</span></a>
+        <a href="relatorios.html"><img src="img/relatorios.svg" alt="">Relatórios</a>
+      </nav>
+      <div class="usuario">
+        <div class="squad"><small>SQUAD</small>Squad Alfa</div>
+        <div class="pessoa">
+          <div class="iniciais">MS</div>
+          <div>Marina Souza<small>Tech lead</small></div>
+        </div>
+        <a href="index.html" class="sair"><img src="img/sair.svg" alt="">Sair</a>
+      </div>
+    </aside>
+
+    <!-- Conteúdo -->
+    <main class="conteudo">
+      <div class="topo">
+        <div>
+          <div class="sobretitulo">Squad Alfa · mês atual</div>
+          <h1>Visão geral</h1>
+          <p>Consumo de IA das soluções da squad neste mês.</p>
+        </div>
+        <select id="periodo" class="select-pequeno" aria-label="Período">
+          <option>Este mês</option>
+          <option>Mês anterior</option>
+        </select>
+      </div>
+
+      <!-- Faixa de aviso -->
+      <div class="faixa">
+        <img src="img/aviso.svg" alt="">
+        <strong>Assistente de atendimento passou de 80% da quota mensal.</strong>
+        <a href="alertas.html">Ver alertas</a>
+      </div>
+
+      <!-- Números do mês -->
+      <div class="cartoes">
+        <div class="cartao">
+          <p class="pequeno">Tokens no mês</p>
+          <div class="numero">8,1 M</div>
+          <p class="pequeno">+12% sobre o mês anterior</p>
+        </div>
+        <div class="cartao">
+          <p class="pequeno">Gasto no mês</p>
+          <div class="numero">R$ 2.510</div>
+          <p class="pequeno">de R$ 4.400 em quotas</p>
+        </div>
+        <div class="cartao">
+          <p class="pequeno">Gasto à toa</p>
+          <div class="numero marrom">R$ 150</div>
+          <p class="pequeno">6% em pedidos fora do escopo</p>
+        </div>
+        <div class="cartao escuro">
+          <p class="pequeno">Alertas ativos</p>
+          <div class="numero qtd-alertas">3</div>
+          <p class="pequeno"><span class="qtd-atencao">2</span> de atenção</p>
+        </div>
+      </div>
+
+      <div class="colunas">
+        <section class="cartao">
+          <h2>Tokens por dia</h2>
+          <p class="pequeno">Últimos 14 dias, em milhares</p>
+          <!-- Cada barra é uma div com altura diferente -->
+          <div class="grafico" role="img" aria-label="Gráfico de barras dos últimos 14 dias. O último dia teve um pico de 1.180 mil tokens.">
+            <div style="height: 63px"></div>
+            <div style="height: 66px"></div>
+            <div style="height: 64px"></div>
+            <div style="height: 72px"></div>
+            <div style="height: 77px"></div>
+            <div style="height: 70px"></div>
+            <div style="height: 61px"></div>
+            <div style="height: 79px"></div>
+            <div style="height: 82px"></div>
+            <div style="height: 77px"></div>
+            <div style="height: 84px"></div>
+            <div style="height: 90px"></div>
+            <div style="height: 82px"></div>
+            <div class="laranja" style="height: 152px"><span>1.180</span></div>
+          </div>
+        </section>
+
+        <section class="cartao">
+          <h2>Uso da quota por solução</h2>
+          <p class="pequeno">Gasto do mês sobre o limite</p>
+          <div class="linha-barra">
+            <div class="entre"><span>Assistente de atendimento</span><span class="porcento">83%</span></div>
+            <div class="barra"><div class="laranja" style="width: 83%"></div></div>
+          </div>
+          <div class="linha-barra">
+            <div class="entre"><span>Análise de contratos</span><span class="porcento">54%</span></div>
+            <div class="barra"><div style="width: 54%"></div></div>
+          </div>
+          <div class="linha-barra">
+            <div class="entre"><span>Gerador de propostas</span><span class="porcento">32%</span></div>
+            <div class="barra"><div style="width: 32%"></div></div>
+          </div>
+          <p class="espaco"><a href="quotas.html">Gerenciar quotas</a></p>
+        </section>
+
+        <section class="cartao">
+          <h2>Por que a IA foi chamada</h2>
+          <p class="pequeno">Participação de cada motivo no custo</p>
+          <div class="linha-motivo">
+            <span>Atendimento ao cliente</span>
+            <div class="barra"><div style="width: 43%"></div></div>
+            <span class="porcento">43%</span>
+          </div>
+          <div class="linha-motivo">
+            <span>Resumo de documentos</span>
+            <div class="barra"><div style="width: 22%"></div></div>
+            <span class="porcento">22%</span>
+          </div>
+          <div class="linha-motivo">
+            <span>Geração de conteúdo</span>
+            <div class="barra"><div style="width: 16%"></div></div>
+            <span class="porcento">16%</span>
+          </div>
+          <div class="linha-motivo">
+            <span>Extração de dados</span>
+            <div class="barra"><div style="width: 13%"></div></div>
+            <span class="porcento">13%</span>
+          </div>
+          <div class="linha-motivo marrom">
+            <span>Fora do escopo<small>Gasto à toa · R$ 150</small></span>
+            <div class="barra"><div class="marrom" style="width: 6%"></div></div>
+            <span class="porcento">6%</span>
+          </div>
+          <p class="espaco"><a href="motivos.html">Ver motivos de uso</a></p>
+        </section>
+
+        <section class="cartao">
+          <h2>Alertas recentes</h2>
+          <div class="alerta-resumo"><span class="tag laranja">Atenção</span> Assistente de atendimento passou de 80% da quota</div>
+          <div class="alerta-resumo"><span class="tag laranja">Atenção</span> Pico de consumo do Cliente Aurora</div>
+          <div class="alerta-resumo"><span class="tag verde">Informativo</span> Pedidos fora do escopo chegaram a 6% do custo</div>
+          <p class="espaco"><a href="alertas.html">Ver todos os alertas</a></p>
+        </section>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/visao-geral.js"></script>
+</body>
+</html>

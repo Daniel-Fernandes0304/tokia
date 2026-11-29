@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO K IA - Entrar</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="acesso">
+
+    <!-- Lado esquerdo: apresentação -->
+    <section class="apresentacao">
+      <a href="index.html" class="logo" aria-label="TO K IA">TO<img src="img/logo.svg" alt=""><span>IA</span></a>
+      <div>
+        <h1>Cada token de IA com dono, limite e retorno.</h1>
+        <div class="vantagem"><span><img src="img/certo.svg" alt=""></span>Consumo por projeto, cliente e motivo de uso</div>
+        <div class="vantagem"><span><img src="img/certo.svg" alt=""></span>Quotas de gasto com alertas antes do estouro</div>
+        <div class="vantagem"><span><img src="img/certo.svg" alt=""></span>Relatório de custo-benefício por solução</div>
+      </div>
+    </section>
+
+    <!-- Lado direito: formulário -->
+    <main class="area-formulario">
+      <form id="form-login" class="formulario" novalidate>
+        <h1>Entrar no painel</h1>
+        <p class="fraco">Acompanhe o consumo de IA da sua squad.</p>
+
+        <div class="campo">
+          <label for="email">E-mail corporativo</label>
+          <input id="email" type="email" placeholder="voce@empresa.com.br" autocomplete="off">
+        </div>
+
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <input id="senha" type="password" placeholder="Sua senha" autocomplete="off">
+        </div>
+
+        <div class="entre">
+          <label class="opcao"><input type="checkbox" checked> Manter conectado</label>
+          <button type="button" id="esqueci" class="botao-link">Esqueci minha senha</button>
+        </div>
+
+        <p id="mensagem" class="erro" role="alert" hidden></p>
+
+        <button type="submit" class="botao">Entrar</button>
+        <a href="visao-geral.html" class="botao claro">Entrar com o login único da empresa</a>
+
+        <p class="fraco centro">Ainda não tem conta? <a href="cadastro.html">Criar conta</a></p>
+        <p class="pequeno centro">Protótipo: não use sua senha real. Nada é enviado nem salvo.</p>
+      </form>
+    </main>
+
+  </div>
+
+  <script src="js/acesso.js"></script>
+</body>
+</html>

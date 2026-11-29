@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO K IA - Criar conta</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="acesso">
+
+    <!-- Lado esquerdo: apresentação -->
+    <section class="apresentacao">
+      <a href="index.html" class="logo" aria-label="TO K IA">TO<img src="img/logo.svg" alt=""><span>IA</span></a>
+      <div>
+        <h1>Como funciona</h1>
+        <div class="passo">
+          <span>1</span>
+          <div>
+            <h3>Crie sua conta</h3>
+            <p>Entre com o e-mail da empresa e escolha a sua squad.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <span>2</span>
+          <div>
+            <h3>Conecte as soluções</h3>
+            <p>As chamadas de IA da squad passam pelo módulo TO K IA.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <span>3</span>
+          <div>
+            <h3>Acompanhe e ajuste</h3>
+            <p>Veja consumo, motivos de uso, quotas e retorno em um só lugar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lado direito: formulário -->
+    <main class="area-formulario">
+      <form id="form-cadastro" class="formulario" novalidate>
+        <h1>Criar conta</h1>
+
+        <div class="campo">
+          <label for="nome">Nome completo</label>
+          <input id="nome" type="text" placeholder="Marina Souza" autocomplete="off">
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail corporativo</label>
+          <input id="email" type="email" placeholder="voce@empresa.com.br" autocomplete="off">
+        </div>
+
+        <div class="campos-lado">
+          <div class="campo">
+            <label for="squad">Squad</label>
+            <select id="squad">
+              <option value="">Selecione</option>
+              <option>Squad Alfa</option>
+              <option>Squad Beta</option>
+              <option>Squad Gama</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="papel">Papel</label>
+            <select id="papel">
+              <option value="">Selecione</option>
+              <option>Tech lead</option>
+              <option>Desenvolvedor(a)</option>
+              <option>Gestor(a)</option>
+              <option>Financeiro</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="campos-lado">
+          <div class="campo">
+            <label for="senha">Senha</label>
+            <input id="senha" type="password" autocomplete="off">
+          </div>
+          <div class="campo">
+            <label for="confirma">Confirmar senha</label>
+            <input id="confirma" type="password" autocomplete="off">
+          </div>
+        </div>
+
+        <label class="opcao"><input type="checkbox" id="termos"> Li e aceito os termos de uso</label>
+
+        <p id="mensagem" class="erro" role="alert" hidden></p>
+
+        <button type="submit" class="botao">Criar conta</button>
+
+        <p class="fraco centro">Já tem conta? <a href="index.html">Entrar</a></p>
+        <p class="pequeno centro">Protótipo: não use sua senha real. Nada é enviado nem salvo.</p>
+      </form>
+    </main>
+
+  </div>
+
+  <script src="js/acesso.js"></script>
+</body>
+</html>

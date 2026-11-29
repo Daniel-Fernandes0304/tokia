@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO K IA - Relatório de custo-benefício</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="painel">
+
+    <!-- Menu lateral -->
+    <aside class="menu">
+      <a href="visao-geral.html" class="logo" aria-label="TO K IA">TO<img src="img/logo.svg" alt=""><span>IA</span></a>
+      <nav aria-label="Principal">
+        <a href="visao-geral.html"><img src="img/visao-geral.svg" alt="">Visão geral</a>
+        <a href="consumo.html"><img src="img/consumo.svg" alt="">Consumo</a>
+        <a href="motivos.html"><img src="img/motivos.svg" alt="">Motivos de uso</a>
+        <a href="quotas.html"><img src="img/quotas.svg" alt="">Quotas</a>
+        <a href="alertas.html"><img src="img/alertas.svg" alt="">Alertas<span class="contador qtd-alertas">3</span></a>
+        <a href="relatorios.html" class="ativo" aria-current="page"><img src="img/relatorios-ativo.svg" alt="">Relatórios</a>
+      </nav>
+      <div class="usuario">
+        <div class="squad"><small>SQUAD</small>Squad Alfa</div>
+        <div class="pessoa">
+          <div class="iniciais">MS</div>
+          <div>Marina Souza<small>Tech lead</small></div>
+        </div>
+        <a href="index.html" class="sair"><img src="img/sair.svg" alt="">Sair</a>
+      </div>
+    </aside>
+
+    <!-- Conteúdo -->
+    <main class="conteudo">
+      <div class="topo">
+        <div>
+          <div class="sobretitulo">Squad Alfa · mês atual</div>
+          <h1>Relatório de custo-benefício</h1>
+          <p>Compara o custo em tokens com o valor que cada solução entrega.</p>
+        </div>
+        <button type="button" id="exportar" class="botao"><img src="img/baixar.svg" alt="">Exportar PDF</button>
+      </div>
+
+      <div class="cartoes tres">
+        <div class="cartao">
+          <p class="pequeno">Custo em tokens</p>
+          <div class="numero">R$ 2.510</div>
+          <p class="pequeno">R$ 150 gastos à toa, fora do escopo</p>
+        </div>
+        <div class="cartao">
+          <p class="pequeno">Valor estimado entregue</p>
+          <div class="numero">R$ 8.820</div>
+          <p class="pequeno">Definido pela squad</p>
+        </div>
+        <div class="cartao escuro">
+          <p class="pequeno">Retorno geral</p>
+          <div class="numero verde">3,5×</div>
+          <p class="pequeno">Para cada R$ 1 gasto</p>
+        </div>
+      </div>
+
+      <section class="cartao">
+        <div class="entre">
+          <div>
+            <h2>Custo e valor por solução</h2>
+            <p class="pequeno">Em reais, no mês atual</p>
+          </div>
+          <div class="legenda">
+            <span><i style="background: #101a17"></i>Custo em tokens</span>
+            <span><i style="background: #2f9d7a"></i>Valor estimado</span>
+          </div>
+        </div>
+        <div class="grupos">
+          <div class="grupo">
+            <div>
+              <div class="coluna">R$ 1.240<div style="height: 43px"></div></div>
+              <div class="coluna">R$ 5.200<div class="valor" style="height: 180px"></div></div>
+            </div>
+            Assistente de atendimento
+          </div>
+          <div class="grupo">
+            <div>
+              <div class="coluna">R$ 860<div style="height: 30px"></div></div>
+              <div class="coluna">R$ 3.100<div class="valor" style="height: 107px"></div></div>
+            </div>
+            Análise de contratos
+          </div>
+          <div class="grupo">
+            <div>
+              <div class="coluna">R$ 410<div style="height: 14px"></div></div>
+              <div class="coluna">R$ 520<div class="valor" style="height: 18px"></div></div>
+            </div>
+            Gerador de propostas
+          </div>
+        </div>
+      </section>
+
+      <section class="cartao">
+        <h2>Resultado por solução</h2>
+        <div class="rolagem">
+          <table class="tabela-larga">
+            <thead>
+              <tr><th>Solução</th><th class="num">Custo</th><th>Resultado medido</th><th class="num">Custo por resultado</th><th class="num">Valor estimado</th><th class="num">Retorno</th><th>Veredito</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Assistente de atendimento</strong></td>
+                <td class="num">R$ 1.240</td>
+                <td>1.850 atendimentos resolvidos<small>R$ 140 gastos fora do escopo</small></td>
+                <td class="num">R$ 0,67</td>
+                <td class="num">R$ 5.200</td>
+                <td class="num"><strong>4,2×</strong></td>
+                <td><span class="tag verde">Vale expandir</span></td>
+              </tr>
+              <tr>
+                <td><strong>Análise de contratos</strong></td>
+                <td class="num">R$ 860</td>
+                <td>140 contratos analisados<small>R$ 10 gastos fora do escopo</small></td>
+                <td class="num">R$ 6,14</td>
+                <td class="num">R$ 3.100</td>
+                <td class="num"><strong>3,6×</strong></td>
+                <td><span class="tag">Manter</span></td>
+              </tr>
+              <tr>
+                <td><strong>Gerador de propostas</strong></td>
+                <td class="num">R$ 410</td>
+                <td>95 propostas geradas</td>
+                <td class="num">R$ 4,32</td>
+                <td class="num">R$ 520</td>
+                <td class="num"><strong>1,3×</strong></td>
+                <td><span class="tag laranja">Rever uso</span></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr><td>Total da squad</td><td class="num">R$ 2.510</td><td></td><td></td><td class="num">R$ 8.820</td><td class="num">3,5×</td><td></td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <p class="pequeno espaco">O valor estimado é definido pela squad, por exemplo horas economizadas multiplicadas pelo custo-hora. Chamadas fora do escopo contam no custo e não somam valor.</p>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/relatorios.js"></script>
+</body>
+</html>

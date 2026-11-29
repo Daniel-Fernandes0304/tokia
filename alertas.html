@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO K IA - Alertas</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="painel">
+
+    <!-- Menu lateral -->
+    <aside class="menu">
+      <a href="visao-geral.html" class="logo" aria-label="TO K IA">TO<img src="img/logo.svg" alt=""><span>IA</span></a>
+      <nav aria-label="Principal">
+        <a href="visao-geral.html"><img src="img/visao-geral.svg" alt="">Visão geral</a>
+        <a href="consumo.html"><img src="img/consumo.svg" alt="">Consumo</a>
+        <a href="motivos.html"><img src="img/motivos.svg" alt="">Motivos de uso</a>
+        <a href="quotas.html"><img src="img/quotas.svg" alt="">Quotas</a>
+        <a href="alertas.html" class="ativo" aria-current="page"><img src="img/alertas-ativo.svg" alt="">Alertas<span class="contador qtd-alertas">3</span></a>
+        <a href="relatorios.html"><img src="img/relatorios.svg" alt="">Relatórios</a>
+      </nav>
+      <div class="usuario">
+        <div class="squad"><small>SQUAD</small>Squad Alfa</div>
+        <div class="pessoa">
+          <div class="iniciais">MS</div>
+          <div>Marina Souza<small>Tech lead</small></div>
+        </div>
+        <a href="index.html" class="sair"><img src="img/sair.svg" alt="">Sair</a>
+      </div>
+    </aside>
+
+    <!-- Conteúdo -->
+    <main class="conteudo">
+      <div class="topo">
+        <div>
+          <div class="sobretitulo">Squad Alfa · mês atual</div>
+          <h1>Alertas</h1>
+          <p>Avisos de consumo acima do esperado, para agir antes de o gasto aparecer na fatura.</p>
+        </div>
+      </div>
+
+      <div class="colunas">
+        <div class="lista">
+          <h2>Ativos (<span class="qtd-alertas">3</span>)</h2>
+          <p id="sem-alertas" class="fraco" hidden>Nenhum alerta ativo.</p>
+
+          <section class="cartao alerta" id="alerta1">
+            <div class="alerta-texto">
+              <img src="img/atencao.svg" alt="">
+              <div>
+                <span class="tag laranja">Atenção</span> <span class="pequeno">Hoje, 09:12</span>
+                <h3>Assistente de atendimento passou de 80% da quota</h3>
+                <p class="pequeno">R$ 1.240 de R$ 1.500 · Clientes Aurora e Vértice</p>
+              </div>
+            </div>
+            <div class="alerta-botoes">
+              <a href="quotas.html" class="botao claro menor">Ajustar quota</a>
+              <button type="button" class="botao menor">Reconhecer</button>
+            </div>
+          </section>
+
+          <section class="cartao alerta" id="alerta2">
+            <div class="alerta-texto">
+              <img src="img/atencao.svg" alt="">
+              <div>
+                <span class="tag laranja">Atenção</span> <span class="pequeno">Ontem, 17:40</span>
+                <h3>Pico de consumo do Cliente Aurora</h3>
+                <p class="pequeno">O consumo de ontem foi 2 vezes a média diária do mês · Assistente de atendimento</p>
+              </div>
+            </div>
+            <div class="alerta-botoes">
+              <a href="consumo.html" class="botao claro menor">Ver consumo</a>
+              <button type="button" class="botao menor">Reconhecer</button>
+            </div>
+          </section>
+
+          <section class="cartao alerta" id="alerta3">
+            <div class="alerta-texto">
+              <img src="img/informativo.svg" alt="">
+              <div>
+                <span class="tag verde">Informativo</span> <span class="pequeno">Há 2 dias</span>
+                <h3>Pedidos fora do escopo chegaram a 6% do custo</h3>
+                <p class="pequeno">R$ 150 gastos à toa no mês, quase todos no Assistente de atendimento. O limite da regra é 10%.</p>
+              </div>
+            </div>
+            <div class="alerta-botoes">
+              <a href="motivos.html" class="botao claro menor">Ver motivos</a>
+              <button type="button" class="botao menor">Reconhecer</button>
+            </div>
+          </section>
+
+          <h2>Resolvidos</h2>
+          <div class="cartao" id="resolvidos">
+            <div class="resolvido"><i></i><span>Quota de Análise de contratos renovada para o novo mês</span><span class="pequeno">há 5 dias</span></div>
+            <div class="resolvido"><i></i><span>Pico de consumo do Cliente Vértice</span><span class="pequeno">há 9 dias</span></div>
+          </div>
+        </div>
+
+        <form id="form-regras" class="cartao">
+          <h2>Regras de alerta</h2>
+          <fieldset>
+            <legend>Avisar quando</legend>
+            <label class="opcao"><input type="checkbox" checked> A quota chegar a 80%</label>
+            <label class="opcao"><input type="checkbox" checked> A quota chegar a 100%</label>
+            <label class="opcao"><input type="checkbox" checked> O consumo diário passar de 2 vezes a média</label>
+            <label class="opcao"><input type="checkbox" checked> Chamadas fora do escopo passarem de 10% do custo</label>
+            <label class="opcao"><input type="checkbox"> Uma solução ficar 3 dias sem chamadas</label>
+          </fieldset>
+          <fieldset>
+            <legend>Canais</legend>
+            <label class="opcao"><input type="checkbox" checked> E-mail da squad</label>
+            <label class="opcao"><input type="checkbox" checked> Slack · #squad-alfa</label>
+            <label class="opcao"><input type="checkbox"> Webhook</label>
+          </fieldset>
+          <button type="submit" class="botao largo espaco">Salvar regras</button>
+          <p id="mensagem" class="sucesso centro" role="status"></p>
+        </form>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/alertas.js"></script>
+</body>
+</html>

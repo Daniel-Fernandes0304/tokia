@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO K IA - Consumo por projeto e cliente</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="painel">
+
+    <!-- Menu lateral -->
+    <aside class="menu">
+      <a href="visao-geral.html" class="logo" aria-label="TO K IA">TO<img src="img/logo.svg" alt=""><span>IA</span></a>
+      <nav aria-label="Principal">
+        <a href="visao-geral.html"><img src="img/visao-geral.svg" alt="">Visão geral</a>
+        <a href="consumo.html" class="ativo" aria-current="page"><img src="img/consumo-ativo.svg" alt="">Consumo</a>
+        <a href="motivos.html"><img src="img/motivos.svg" alt="">Motivos de uso</a>
+        <a href="quotas.html"><img src="img/quotas.svg" alt="">Quotas</a>
+        <a href="alertas.html"><img src="img/alertas.svg" alt="">Alertas<span class="contador qtd-alertas">3</span></a>
+        <a href="relatorios.html"><img src="img/relatorios.svg" alt="">Relatórios</a>
+      </nav>
+      <div class="usuario">
+        <div class="squad"><small>SQUAD</small>Squad Alfa</div>
+        <div class="pessoa">
+          <div class="iniciais">MS</div>
+          <div>Marina Souza<small>Tech lead</small></div>
+        </div>
+        <a href="index.html" class="sair"><img src="img/sair.svg" alt="">Sair</a>
+      </div>
+    </aside>
+
+    <!-- Conteúdo -->
+    <main class="conteudo">
+      <div class="topo">
+        <div>
+          <div class="sobretitulo">Squad Alfa · mês atual</div>
+          <h1>Consumo por projeto e cliente</h1>
+          <p>Quem está consumindo os tokens de cada solução.</p>
+        </div>
+      </div>
+
+      <!-- Filtros -->
+      <div class="cartao campos-lado">
+        <div class="campo">
+          <label for="busca">Buscar</label>
+          <input id="busca" type="search" placeholder="Solução, cliente ou projeto">
+        </div>
+        <div class="campo">
+          <label for="filtro-solucao">Solução</label>
+          <select id="filtro-solucao">
+            <option value="">Todas</option>
+            <option>Assistente de atendimento</option>
+            <option>Análise de contratos</option>
+            <option>Gerador de propostas</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="filtro-tipo">Tipo</label>
+          <select id="filtro-tipo">
+            <option value="">Todos</option>
+            <option>Cliente</option>
+            <option>Projeto interno</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Um cartão por cliente ou projeto -->
+      <div class="cartoes">
+        <div class="cartao">
+          <p class="pequeno">Cliente Aurora</p>
+          <div class="numero">R$ 700</div>
+          <p class="pequeno">2,3 M tokens · 28% do gasto</p>
+        </div>
+        <div class="cartao">
+          <p class="pequeno">Cliente Vértice</p>
+          <div class="numero">R$ 1.040</div>
+          <p class="pequeno">3,4 M tokens · 41% do gasto</p>
+        </div>
+        <div class="cartao">
+          <p class="pequeno">Projeto interno · Jurídico</p>
+          <div class="numero">R$ 360</div>
+          <p class="pequeno">1,1 M tokens · 14% do gasto</p>
+        </div>
+        <div class="cartao">
+          <p class="pequeno">Projeto interno · Comercial</p>
+          <div class="numero">R$ 410</div>
+          <p class="pequeno">1,3 M tokens · 16% do gasto</p>
+        </div>
+      </div>
+
+      <section class="cartao">
+        <h2>Detalhamento</h2>
+        <p id="quantidade" class="pequeno">5 de 5 linhas</p>
+        <div class="rolagem">
+          <table id="tabela-consumo" class="tabela-larga">
+            <thead>
+              <tr><th>Solução</th><th>Cliente ou projeto</th><th class="num">Chamadas</th><th class="num">Tokens</th><th class="num">Custo</th><th>Fora do escopo</th></tr>
+            </thead>
+            <tbody>
+              <tr data-chamadas="5400" data-tokens="2.3" data-custo="700" data-fora="80">
+                <td><strong>Assistente de atendimento</strong></td>
+                <td>Cliente Aurora</td>
+                <td class="num">5.400</td>
+                <td class="num">2,3 M</td>
+                <td class="num">R$ 700</td>
+                <td class="fora">R$ 80</td>
+              </tr>
+              <tr data-chamadas="4400" data-tokens="1.8" data-custo="540" data-fora="60">
+                <td><strong>Assistente de atendimento</strong></td>
+                <td>Cliente Vértice</td>
+                <td class="num">4.400</td>
+                <td class="num">1,8 M</td>
+                <td class="num">R$ 540</td>
+                <td class="fora">R$ 60</td>
+              </tr>
+              <tr data-chamadas="2100" data-tokens="1.6" data-custo="500" data-fora="10">
+                <td><strong>Análise de contratos</strong></td>
+                <td>Cliente Vértice</td>
+                <td class="num">2.100</td>
+                <td class="num">1,6 M</td>
+                <td class="num">R$ 500</td>
+                <td class="fora">R$ 10</td>
+              </tr>
+              <tr data-chamadas="1600" data-tokens="1.1" data-custo="360" data-fora="0">
+                <td><strong>Análise de contratos</strong></td>
+                <td>Projeto interno · Jurídico</td>
+                <td class="num">1.600</td>
+                <td class="num">1,1 M</td>
+                <td class="num">R$ 360</td>
+                <td class="fraco">—</td>
+              </tr>
+              <tr data-chamadas="650" data-tokens="1.3" data-custo="410" data-fora="0">
+                <td><strong>Gerador de propostas</strong></td>
+                <td>Projeto interno · Comercial</td>
+                <td class="num">650</td>
+                <td class="num">1,3 M</td>
+                <td class="num">R$ 410</td>
+                <td class="fraco">—</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td>Total</td>
+                <td></td>
+                <td class="num" id="total-chamadas">14.150</td>
+                <td class="num" id="total-tokens">8,1 M</td>
+                <td class="num" id="total-custo">R$ 2.510</td>
+                <td class="fora" id="total-fora">R$ 150</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/consumo.js"></script>
+</body>
+</html>
