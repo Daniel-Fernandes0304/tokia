@@ -34,7 +34,7 @@ atualizarContador();
 let menu = document.querySelector(".menu nav");
 menu.scrollLeft = document.querySelector(".ativo").offsetLeft - 16;
 
-// Mostra os dados de quem criou a conta
+// Mostra os dados de quem entrou
 let textoUsuario = sessionStorage.getItem("usuario");
 
 if (textoUsuario !== null) {
@@ -62,7 +62,8 @@ if (textoUsuario !== null) {
   }
 }
 
-// Ao sair, apaga os dados temporarios
+// Ao sair, esquece quem estava usando o painel
 document.getElementById("sair").addEventListener("click", function () {
-  sessionStorage.clear();
+  sessionStorage.removeItem("usuario");
+  sessionStorage.removeItem("reconhecidos");
 });
