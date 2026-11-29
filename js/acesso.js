@@ -7,6 +7,14 @@ let formLogin = document.getElementById("form-login");
 let formCadastro = document.getElementById("form-cadastro");
 let mensagem = document.getElementById("mensagem");
 
+// Conta de exemplo que ja vem pronta para o login unico
+let contaLoginUnico = {
+  nome: "Ana Lima",
+  email: "ana.lima@empresa.com.br",
+  squad: "Squad Alfa",
+  papel: "Tech lead"
+};
+
 // Mostra o erro embaixo do formulario
 function mostrarErro(texto) {
   mensagem.textContent = texto;
@@ -59,12 +67,14 @@ if (formLogin) {
     }
   });
 
-  // Login unico: so precisa do e-mail
+  // Login unico: sem e-mail digitado, entra com a conta de exemplo
   document.getElementById("login-unico").addEventListener("click", function () {
     let email = document.getElementById("email").value.trim();
 
-    if (!email.includes("@")) {
-      mostrarErro("Digite o seu e-mail para usar o login único.");
+    if (email === "" || email === contaLoginUnico.email) {
+      entrar(contaLoginUnico);
+    } else if (!email.includes("@")) {
+      mostrarErro("Digite um e-mail válido.");
     } else {
       entrar(buscarUsuario(email));
     }
